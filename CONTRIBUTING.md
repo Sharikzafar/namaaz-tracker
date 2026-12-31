@@ -1,6 +1,6 @@
 # Contributing
 
-1. Run `./test.sh` on Apple Silicon macOS before making changes.
+1. After extracting a source archive, run `chmod +x build.sh test.sh`. Run `./test.sh` on Apple Silicon macOS before making changes.
 2. Keep changes small, explain the reason, and include synthetic tests for changes to date/status logic.
 3. For UI changes, rebuild and check keyboard navigation, accessibility labels, minimum window layout, date navigation and persistence in an isolated test account or synthetic environment.
 4. Keep the app offline, avoid unnecessary dependencies, and do not request new OS permissions without a documented user benefit.

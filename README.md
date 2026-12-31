@@ -20,6 +20,7 @@ Requirements: Apple Silicon Mac, macOS 14 or later, and Apple's Xcode Command Li
 From the extracted repository:
 
 ```sh
+chmod +x build.sh test.sh
 ./test.sh
 ./build.sh
 open "Build/Namaaz Tracker.app"
